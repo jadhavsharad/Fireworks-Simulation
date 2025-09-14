@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fireworks Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <canvas id="fireworksCanvas"></canvas>
+    <div id="instructions">Click or tap to launch a custom firework!</div>
+
+    <!-- Control Panel UI -->
+    <div id="controls">
+        <div class="control-group">
+            <label for="fireworkType">Firework Type</label>
+            <select id="fireworkType">
+                <option value="normal">Normal Burst</option>
+                <option value="crackle">Crackle</option>
+                <option value="ring">Ring</option>
+                <option value="heart">Heart</option>
+                <option value="falling">Falling Leaves</option>
+                <option value="multi">Multi-Break</option>
+            </select>
+        </div>
+        <div class="control-group">
+            <label>Settings</label>
+            <button id="soundToggle">Sound: On</button>
+            <button id="autoLaunchToggle">Auto-Launch: On</button>
+            <button id="reduceMotionToggle">Reduce Motion: Off</button>
+        </div>
+        <div class="control-group">
+            <label>Actions</label>
+            <button id="finaleButton">Grand Finale!</button>
+            <button id="clearButton">Clear Canvas</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+
